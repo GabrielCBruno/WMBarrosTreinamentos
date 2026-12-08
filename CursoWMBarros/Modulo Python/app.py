@@ -14,7 +14,7 @@ def somar():
     numero2 = dados.get("numero2")
 
     resultado = numero1 + numero2
-    return jsonify({"resultado": resultado})
+    return jsonify({"resultado": resultado}) #Boas praticas devolver em JSON {variavel/nome : valor}
 
 @app.post("/subtraia")
 def subtrair():
@@ -24,4 +24,4 @@ def subtrair():
     numero2 = dados.get("numero2")
 
     resultado = numero1 - numero2
-    return jsonify({"resultado": resultado})
+    return jsonify({"resultado": resultado}) # jsonify função que devolve um json
