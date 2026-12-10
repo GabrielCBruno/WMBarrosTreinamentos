@@ -1,0 +1,15 @@
+$kind: http-request
+url: http://127.0.0.1:5000/soma
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"numero1\" : 13,\r
+
+    \    \"numero2\" : 7\r
+
+    \r
+
+    }"
+order: 1000
