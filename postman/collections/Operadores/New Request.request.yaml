@@ -1,0 +1,15 @@
+$kind: http-request
+url: http://localhost:5000/calculadora_resposta
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"n1\" : 10,\r
+
+    \    \"n2\" : 20,\r
+
+    \    \"op\" : \"+\"\r
+
+    }"
+order: 1000
