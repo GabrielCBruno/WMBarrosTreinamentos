@@ -1,0 +1,19 @@
+$kind: http-request
+url: http://localhost:5000/calculo_media
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"nome\" : \"Carlos\",\r
+
+    \    \"nota1\" : 30,\r
+
+    \    \"nota2\" : 30,\r
+
+    \    \"nota3\" : 20,\r
+
+    \    \"nota4\" : 80\r
+
+    }"
+order: 1033
